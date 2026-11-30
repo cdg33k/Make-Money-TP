@@ -1,7 +1,6 @@
 # Make-Money-TP
 Hi Professor, this tihs the repo for the make money TP 
 
-```markdown
 # Make Change Problem — Practical Work (UE 7: Mobility in Smart Cities)
 
 **Team:** AYETOLOU Cynthia & ABIONA Boluwatife  
@@ -19,11 +18,9 @@ The project compares three algorithmic approaches:
 
 ## Repository Structure
 
-```text
 ├── main.cpp      # Complete C++ source code (Greedy, Recursive All, Recursive with Cut, Benchmarks)
 └── README.md     # Project documentation and build instructions
 
-```
 
 ## How to Compile and Run
 
