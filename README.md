@@ -1,7 +1,7 @@
 # Make-Money-TP
 Hi Professor, this tihs the repo for the make money TP 
 
-# Make Change Problem — Practical Work (UE 7: Mobility in Smart Cities)
+# Make Change Problem 
 
 **Team:** AYETOLOU Cynthia & ABIONA Boluwatife  
 **Date:** November 2026  
